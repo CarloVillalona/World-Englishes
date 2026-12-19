@@ -1,0 +1,1107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Carlo S. Villalona, LPT, PhD">
+<meta name="robots" content="noindex">
+<meta name="description" content="Class site for PHDENG 3316 World Englishes, Graduate School of Education, UPHSD Las Piñas, 2nd Semester AY 2026–2027.">
+<title>World Englishes · PHDENG 3316</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cinzel+Decorative:wght@700;900&family=Public+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#5c0f1c;        /* hero and footer ground */
+  --plum-2:#74182a;
+  --ink:#241517;
+  --muted:#6a5759;
+  --paper:#ffffff;
+  --card:#ffffff;
+  --line:#e7d8d6;
+  --marigold:#f2b705;    /* live sessions, primary actions */
+  --teal-soft:#f8efee;   /* pale maroon tint for notes */
+  --gold-soft:#fdf1cf;
+  --display:"Public Sans",system-ui,sans-serif;
+  --head:"Source Serif 4",Georgia,serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.12;margin:0;letter-spacing:-.012em}
+p{margin:0 0 1em}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:20;background:rgba(92,15,28,.97);backdrop-filter:blur(8px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.nav .brand{font-family:var(--display);font-weight:700;text-decoration:none;white-space:nowrap}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav li a{display:block;padding:7px 9px;border-radius:999px;font-family:var(--display);font-size:14px;text-decoration:none;color:#f4e0dd;white-space:nowrap}
+.nav li a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.nav li a.on{background:var(--marigold);color:var(--plum)}
+
+/* ---------- hero ---------- */
+.hero{background:var(--plum);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:64px}
+.hero .course{font-family:var(--display);font-size:16px;color:#f1d9d6;margin-bottom:22px}
+.hero .course b{color:var(--marigold);font-weight:700}
+.hero h1{font-size:clamp(2.4rem,5vw,3.9rem);font-weight:700;letter-spacing:-.02em}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--marigold)}
+.hero .lede{font-size:1.15rem;color:#f8eae8;max-width:34em;margin:26px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:16px;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid transparent;cursor:pointer}
+.btn.solid{background:var(--marigold);color:var(--plum)}
+.btn.solid:hover{background:#ffc933}
+.btn.ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{border-color:#fff}
+.btn.dark{background:var(--plum);color:#fff}
+.btn.dark:hover{background:var(--plum-2)}
+.btn.line{border-color:var(--plum);color:var(--plum);background:transparent}
+.btn.line:hover{background:var(--plum);color:#fff}
+
+.onion{width:100%;max-width:440px;justify-self:end}
+.onion text{font-family:var(--display);font-size:13px;fill:#fff}
+.onion .cap{font-size:12px;fill:#f1d9d6}
+.onion circle{transform-origin:220px 220px;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.onion circle:nth-of-type(2){animation-delay:.08s}
+.onion circle:nth-of-type(3){animation-delay:.16s}
+.onion circle:nth-of-type(4){animation-delay:.24s}
+.onion circle:nth-of-type(5){animation-delay:.32s}
+@keyframes grow{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.onion circle{animation:none}html{scroll-behavior:auto}}
+
+.notice{background:var(--gold-soft);border-bottom:1px solid #ecd48a;color:var(--ink)}
+.notice .wrap{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding-top:16px;padding-bottom:16px;font-size:16.5px;line-height:1.45}
+.notice strong{font-family:var(--display);color:var(--plum)}
+.facts{background:var(--plum-2);color:#fff;border-top:4px solid var(--marigold)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:22px 20px 22px 0;border-right:1px solid rgba(255,255,255,.14);margin-right:20px}
+.facts div:last-child{border:0;margin:0}
+.facts dt{font-family:var(--display);font-size:14px;color:#f1d9d6;margin-bottom:4px}
+.facts dd{margin:0;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.3}
+dl{margin:0}
+
+/* ---------- sections ---------- */
+section{padding:84px 0 12px}
+.head{max-width:44em;margin-bottom:34px}
+.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin-bottom:12px}
+.head p{color:var(--muted);margin:0}
+h3{font-size:1.3rem;font-weight:700}
+.tag{display:inline-block;font-family:var(--display);font-size:13.5px;font-weight:700;padding:3px 11px;border-radius:999px;line-height:1.5}
+.tag.live{background:var(--marigold);color:var(--plum)}
+.tag.self{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}
+.tag.due{background:var(--plum);color:#fff}
+.tag.a{background:var(--gold-soft);color:var(--plum)}
+.tag.b{background:var(--gold-soft);color:var(--plum)}
+.tag.c{background:var(--gold-soft);color:var(--plum)}
+
+/* start here */
+.start{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.doc{box-shadow:0 1px 0 var(--line);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;text-decoration:none;transition:border-color .15s,transform .15s}
+.doc:hover{border-color:var(--plum);transform:translateY(-2px)}
+.doc h3{margin-bottom:8px}
+.doc p{font-size:16px;color:var(--muted);margin:0 0 18px}
+.doc .go{margin-top:auto;font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.doc.first{grid-row:span 2;background:var(--plum);color:#fff;border-color:var(--plum);justify-content:flex-end;min-height:300px}
+.doc.first h3{font-size:2rem}
+.doc.first p{color:#f4e0dd;font-size:17px}
+.doc.first .go{color:var(--marigold)}
+.doc.first .n{font-family:var(--display);font-size:15px;color:var(--marigold);margin-bottom:auto}
+
+/* schedule */
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.week{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.week header{padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+.week header .wk{font-family:var(--head);font-weight:700;font-size:1.5rem}
+.week header .dt{font-family:var(--display);font-size:15px;color:var(--muted)}
+.week h4{font-size:1.05rem;font-weight:700;line-height:1.25;margin-top:10px}
+.slot{padding:14px 20px;border-bottom:1px dashed var(--line);font-size:16px;line-height:1.45}
+.slot:last-child{border:0}
+.slot .when{font-family:var(--display);font-size:14px;color:var(--muted);display:block;margin:6px 0 2px}
+.slot.liveb{background:var(--gold-soft)}
+.slot.dueb{background:#fcf7f6;margin-top:auto}
+.slot.dueb .tag{border-radius:8px;margin-bottom:4px}
+.slot b{font-family:var(--display)}
+.exams{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.exam{background:var(--plum);color:#fff;border-radius:var(--r);padding:22px 24px}
+.exam h3{margin:12px 0 4px;font-size:1.4rem}
+.exam .xd{margin:0;font-family:var(--display);color:var(--marigold);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-family:var(--display);font-size:15px;color:var(--muted)}
+
+/* modules */
+.mods{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mod{display:grid;grid-template-columns:64px 1fr auto auto;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line);text-decoration:none}
+.mod:last-child{border:0}
+.mod:hover{background:#fdf9f8}
+.mod .no{font-family:var(--head);font-weight:700;font-size:1.7rem;color:var(--plum)}
+.mod .t{font-family:var(--head);font-weight:700;font-size:1.1rem;line-height:1.25}
+.mod .s{font-size:15.5px;color:var(--muted);display:block;font-family:var(--body);font-weight:400;margin-top:3px}
+.mod .open{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.mod.zero,.mod.zero:hover{background:var(--gold-soft)}
+.wkrow{padding:10px 22px;background:#f6eceb;font-family:var(--display);font-weight:700;font-size:15px;border-bottom:1px solid var(--line)}
+
+/* tasks */
+.tasks{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.task .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.task .pct{font-family:var(--head);font-weight:700;font-size:2rem;color:var(--plum);white-space:nowrap}
+.task h3{margin-bottom:10px}
+.task p{font-size:16.5px}
+.task .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.note{background:var(--teal-soft);border-radius:var(--r);padding:18px 22px;margin-top:16px;font-size:16.5px}
+.note b{font-family:var(--display)}
+
+/* conference */
+.conf{background:var(--plum);color:#fff;margin-top:84px;padding:84px 0}
+.conf .head p{color:#f4e0dd}
+.strands{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
+.strand{background:#fff;color:var(--ink);border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
+.strand .who{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-family:var(--display);font-size:15px;color:var(--muted)}
+.strand h3{margin-bottom:10px;font-size:1.2rem;line-height:1.2}
+.strand p{font-size:16px}
+.strand details{margin:0 0 16px;font-size:15.5px}
+.strand summary{font-family:var(--display);font-weight:700;cursor:pointer;color:var(--plum)}
+.strand ol{margin:10px 0 0;padding-left:20px}
+.strand li{margin-bottom:6px}
+.strand .btn{margin-top:auto;text-align:center;font-size:15px;padding:11px 16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two>*,.three>*{min-width:0}
+.panel code{overflow-wrap:anywhere}
+.panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:26px}
+.panel h3{margin-bottom:14px}
+.run{list-style:none;margin:0;padding:0;font-size:16px}
+.run li{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.run li:last-child{border:0}
+.run .tm{font-family:var(--display);font-weight:700;color:var(--marigold)}
+.rules{margin:0;padding-left:20px;font-size:16.5px}
+.rules li{margin-bottom:8px}
+.rub{width:100%;border-collapse:collapse;font-size:16px}
+.rub td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.rub td:last-child{text-align:right;font-family:var(--display);font-weight:700;color:var(--marigold);width:56px}
+.rub tr:last-child td{border:0;font-family:var(--display);font-weight:700}
+.fine{margin:16px 0 0;font-size:16px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;background:rgba(255,255,255,.12);padding:2px 7px;border-radius:6px}
+
+/* ---------- about, outcomes, the field ---------- */
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.about .prose p{max-width:38em}
+.about .prose p:first-child{font-size:1.18rem;line-height:1.55}
+.aside{border-left:4px solid var(--marigold);padding:4px 0 4px 22px}
+.aside h3{font-size:1.1rem;margin-bottom:8px}
+.aside p{font-size:16.5px}
+.aside ul{margin:0 0 18px;padding-left:18px;font-size:16px}
+.aside li{margin-bottom:4px}
+.sub{font-size:1.45rem;font-weight:700;margin:52px 0 8px}
+.subp{color:var(--muted);max-width:44em;margin:0 0 22px}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.level{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--plum);border-radius:var(--r);padding:22px 24px}
+.level .lv{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.level h3{margin:4px 0 8px}
+.level p{margin:0;font-size:16.5px}
+.chain{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0;font-family:var(--display);font-weight:700;font-size:15px}
+.chain li{background:var(--plum);color:#fff;padding:9px 16px;border-radius:999px;display:flex;align-items:center}
+.chain li:not(:last-child)::after{content:"";width:0;height:0;border:5px solid transparent;border-left:7px solid var(--marigold);margin-left:10px;margin-right:-8px}
+.chain li:last-child{background:var(--marigold);color:var(--plum)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;font-family:var(--display);font-size:14.5px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:#fff}
+.clos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:1px solid var(--line)}
+.clos li{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.clos .n{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);background:var(--gold-soft);border-radius:8px;padding:4px 0;text-align:center;align-self:start}
+.clos b{font-family:var(--head);font-size:1.08rem;display:block;margin-bottom:2px}
+.clos span{font-size:16px;color:#3d2c2e}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.theme{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.theme .lv{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.theme h3{font-size:1.12rem;line-height:1.25;margin:4px 0 10px}
+.theme ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.5}
+.theme li{margin-bottom:5px}
+.qs{margin:0;padding-left:26px;columns:2;column-gap:44px;font-size:16.5px}
+.qs li{break-inside:avoid;margin-bottom:12px;padding-left:4px}
+.qs li::marker{font-family:var(--display);font-weight:700;color:var(--plum)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:99px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:76px 1fr;gap:48px;padding:0 0 22px;position:relative}
+.tl li::before{content:"";position:absolute;left:93px;top:8px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--plum)}
+.tl li.pivot::before{background:var(--marigold)}
+.tl .yr{font-family:var(--head);font-weight:700;font-size:1.35rem;color:var(--plum);text-align:right;line-height:1.3}
+.tl b{font-family:var(--head);font-size:1.08rem;display:block}
+.tl span{font-size:16px;color:#3d2c2e;display:block;max-width:44em}
+.scholars{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px}
+.scholars h3{font-size:1.05rem;padding-bottom:8px;border-bottom:2px solid var(--plum);margin-bottom:10px}
+.scholars ul{list-style:none;margin:0;padding:0;font-size:15.5px;line-height:1.45}
+.scholars li{padding:6px 0;border-bottom:1px solid var(--line)}
+.scholars li b{font-family:var(--display);font-weight:600;display:block}
+.scholars li span{color:var(--muted)}
+.bm{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.45;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.bm th{font-family:var(--display);font-size:14px;text-align:left;background:var(--plum);color:#fff;padding:12px 16px}
+.bm td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+.bm td:first-child{font-family:var(--display);font-weight:600;width:27%}
+.bm .loc{background:#fcf7f6;font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum)}
+.bmnote{font-size:15px;color:var(--muted);margin:10px 0 0}
+.regs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+/* professor */
+.prof{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+.portrait{position:relative;margin:0 14px 14px 0}
+.portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:3px solid var(--marigold);border-radius:var(--r)}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--r);background:var(--plum)}
+.prof .role{font-family:var(--display);font-weight:600;color:var(--plum);margin:6px 0 18px}
+.prof h3.nm{font-size:1.9rem}
+.prof .bio p{max-width:40em}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;margin-top:26px}
+.creds h4{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted);letter-spacing:0;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--plum)}
+.creds ul{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.45}
+.creds li{padding:7px 0;border-bottom:1px solid var(--line)}
+.creds li span{display:block;font-family:var(--display);font-size:14px;color:var(--muted)}
+
+/* profile */
+.profile{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.sheet h3{margin-bottom:14px}
+.fields{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;font-size:16px}
+.fields li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line)}
+.steps{margin:0 0 22px;padding-left:22px}
+.steps li{margin-bottom:8px}
+.profile .note{margin-top:24px}
+
+/* readings */
+.read details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:12px}
+.read summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-family:var(--display);font-weight:700;font-size:1.15rem}
+.read summary::-webkit-details-marker{display:none}
+.read summary small{font-weight:400;font-size:15px;color:var(--muted)}
+.read summary::after{content:"+";font-size:1.6rem;font-weight:400;color:var(--plum);line-height:1}
+.read details[open] summary::after{content:"\2212"}
+.read ol{margin:0;padding:0 24px 18px 46px;font-size:16.5px}
+.read li{padding:10px 0;border-top:1px solid var(--line)}
+.read li a{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.read .opt{font-family:var(--display);font-size:13.5px;color:var(--muted)}
+
+/* grading */
+.bars{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 26px}
+.bar{display:grid;grid-template-columns:minmax(220px,1.3fr) 2fr 56px;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.bar:last-child{border:0}
+.bar .nm{font-family:var(--head);font-weight:700;font-size:1.02rem;line-height:1.25}
+.bar .nm small{display:block;font-family:var(--body);font-weight:400;font-size:15px;color:var(--muted)}
+.bar .track{height:14px;background:#f6eceb;border-radius:999px;overflow:hidden}
+.bar .track i{display:block;height:100%;background:var(--plum);border-radius:999px}
+.bar.big .track i{background:var(--marigold)}
+.bar .v{font-family:var(--head);font-weight:700;font-size:1.3rem;text-align:right}
+.stds{columns:2;column-gap:40px;margin:14px 0 0;padding-left:20px;font-size:16.5px}
+.stds li{break-inside:avoid;margin-bottom:6px}
+
+/* policies */
+.pols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pol{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;font-size:16.5px}
+.pol h3{margin-bottom:12px}
+.pol ul{margin:0;padding-left:20px}
+.pol li{margin-bottom:8px}
+.pol b{font-family:var(--display)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#f6eceb;border-radius:10px;padding:10px 12px;margin:0 0 14px;font-family:var(--display);font-size:15px;word-break:break-all}
+.mail button{font-family:var(--display);font-weight:700;font-size:14px;border:0;background:var(--plum);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
+
+/* quote and footer */
+.quote{padding:96px 0}
+.quote blockquote{margin:0;max-width:22em;font-family:var(--head);font-weight:600;font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.16;letter-spacing:-.02em}
+.quote blockquote mark{background:linear-gradient(transparent 62%,var(--marigold) 62%);color:inherit}
+.quote cite{display:block;margin-top:20px;font-style:normal;font-family:var(--display);font-size:15px;color:var(--muted)}
+footer{background:var(--plum);color:#f1d9d6;padding:36px 0;font-size:15.5px}
+footer p{margin:0;max-width:52em}
+
+@media (max-width:920px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px}
+  .onion{justify-self:start;max-width:340px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .facts div{border:0;margin:0;padding:16px 12px 16px 0}
+  .prof,.creds,.about,.levels,.clos,.themes,.scholars,.regs,.start,.weeks,.exams,.tasks,.strands,.two,.profile,.pols{grid-template-columns:1fr}
+  .doc.first{grid-row:auto;min-height:0}
+  .doc.first .n{margin-bottom:28px}
+  .mod{grid-template-columns:44px 1fr;gap:6px 14px}
+  .mod .tag,.mod .open{grid-column:2;justify-self:start}
+  .bar{grid-template-columns:1fr 52px}
+  .bar .track{grid-column:1/-1;grid-row:2}
+  .portrait{max-width:260px}
+  .fields,.stds,.qs{columns:1}
+  .tl::before{left:63px}.tl li{grid-template-columns:48px 1fr;gap:34px}.tl li::before{left:57px}.tl .yr{font-size:1.05rem}
+  .bm thead{display:none}.bm,.bm tbody,.bm tr,.bm td{display:block;width:100%!important}.bm td{border-top:0;padding:4px 16px}.bm tr{border-top:1px solid var(--line);padding:10px 0}
+  section{padding-top:60px}
+  .nav .brand{display:none}
+  .nav ul{margin-left:-8px}
+}
+@media (max-width:480px){body{font-size:17px}.wrap{padding:0 16px}.facts .wrap{grid-template-columns:1fr}}
+
+/* ---------- additions for MAEEMNGT 2211 ---------- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero.banner{padding:0}
+.hero.banner picture{display:block;max-width:1400px;margin:0 auto}
+.bannerimg{display:block;width:100%;height:auto}
+.hero.banner .wrap{display:block;padding-top:22px;padding-bottom:34px}
+.hero.banner .btns{justify-content:center}
+.hero.banner .mobtext{display:none}
+.hero.banner .lede{margin:10px 0 22px;font-size:1.05rem}
+.hero.banner .course{margin-bottom:0}
+@media (max-width:700px){.hero.banner .mobtext{display:block}.hero.banner .btns{justify-content:flex-start}.hero.banner .wrap{padding-top:18px}}
+
+
+.dom{width:100%;max-width:440px;justify-self:end}
+.dom text{font-family:var(--display);font-size:12.5px;fill:#fff;font-weight:600}
+.dom .cap{font-size:12px;fill:#f1d9d6;font-weight:400}
+.dom line{stroke:rgba(255,255,255,.28);stroke-width:2}
+.dom g{transform-origin:220px 205px;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.dom g:nth-of-type(2){animation-delay:.08s}.dom g:nth-of-type(3){animation-delay:.16s}.dom g:nth-of-type(4){animation-delay:.24s}.dom g:nth-of-type(5){animation-delay:.32s}.dom g:nth-of-type(6){animation-delay:.4s}
+@media (prefers-reduced-motion:reduce){.dom g{animation:none}}
+.slot .sub{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);white-space:nowrap;text-underline-offset:3px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.week.now{border-color:var(--plum);box-shadow:0 0 0 2px var(--plum)}
+.week.now header .wk::after{content:"This week";font-family:var(--display);font-size:13px;font-weight:700;background:var(--marigold);color:var(--plum);padding:3px 10px;border-radius:999px;margin-left:10px;vertical-align:middle}
+.exam p{margin:8px 0 0;font-size:16px;color:#f8eae8}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
+.run.sm li{grid-template-columns:96px 1fr;font-size:15.5px}
+.panel .sm-note{font-size:15px;color:#f1d9d6;margin:12px 0 0}
+.conf h3.csub{font-size:1.45rem;margin:44px 0 18px}
+.strand .sub2{font-size:15px;color:var(--muted);margin:0 0 12px}
+.strand details{margin-bottom:0}
+.task .pct small{display:block;font-family:var(--display);font-size:13px;font-weight:600;color:var(--muted);text-align:right;line-height:1.2}
+.tbtns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px}.tbtns .btn{font-size:15px;padding:10px 20px}
+.task .go{display:inline-block;font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.gradegrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gradegrid h3{margin:0 0 12px}
+.formula{font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--plum)}
+.scale{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.scale td{padding:7px 0;border-bottom:1px solid var(--line)}
+.scale td:nth-child(2){font-family:var(--display);font-weight:700;text-align:center;width:70px}
+.scale td:last-child{text-align:right;color:var(--muted)}
+.themes .theme .dm{font-family:var(--display);font-size:13.5px;color:var(--plum);background:var(--gold-soft);border-radius:8px;padding:3px 9px;display:inline-block;margin-bottom:10px}
+.note a,.subp a,.head a{color:var(--plum);text-underline-offset:3px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+@media (max-width:920px){.start .doc{grid-column:auto!important}.three,.gradegrid{grid-template-columns:1fr}.dom{justify-self:start;max-width:340px}}
+/* ---------- additions for class site ---------- */
+.hero.banner .titleblock{text-align:center;max-width:50em;margin:0 auto}
+.hero.banner .titleblock .course{margin:0 0 8px}
+.hero.banner h1.ttl{font-size:clamp(2rem,4.4vw,3.2rem)}
+.hero.banner .titleblock .lede{margin:12px auto 24px;max-width:38em}
+@media (max-width:700px){.hero.banner .titleblock{text-align:left}}
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.term header{padding:18px 20px 14px;border-bottom:1px solid var(--line);background:#fcf7f6}
+.term header .wk{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.term header h3{margin-top:4px}
+.wkslot{padding:14px 20px;border-bottom:1px dashed var(--line);font-size:16px;line-height:1.45}
+.wkslot:last-child{border:0}
+.wkslot .w{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);display:block;margin-bottom:2px}
+.wkslot .out{display:block;font-family:var(--display);font-size:14px;color:var(--muted);margin-top:4px}
+.wkslot.ex{background:var(--plum);color:#fff;margin-top:auto}
+.wkslot.ex .w{color:var(--marigold)}
+.wkslot.ex b{font-family:var(--display)}
+.mod{grid-template-columns:64px 1fr auto auto}
+.mod .open+.open{margin-left:0}
+.mod .open.soft{color:var(--muted);text-decoration-color:var(--line)}
+.refs{margin:0;padding-left:22px;font-size:16.5px}
+.refs li{margin-bottom:12px;padding-left:2px}
+.consult{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:920px){.roadmap,.consult{grid-template-columns:1fr}.mod .open{grid-column:2;justify-self:start}}
+.mod{grid-template-columns:64px 1fr auto auto auto auto}
+.mod .tk{display:block;font-family:var(--display);font-weight:400;font-size:14.5px;color:var(--ink);margin-top:6px}
+.mod .tk b{font-weight:700}
+.mod .fn{display:block;font-family:var(--display);font-weight:400;font-size:14px;color:var(--muted);margin-top:3px}
+.mod .fn code{background:var(--gold-soft);color:var(--plum);font-size:13px;padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+.mod .open.sbm{background:var(--plum);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px}
+.mod .open.sbm:hover{background:var(--plum-2)}
+.howsub{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--marigold);border-radius:var(--r);padding:22px 26px;margin-bottom:18px;font-size:16.5px}
+.howsub h3{margin-bottom:10px}
+.howsub ol{margin:0;padding-left:22px}
+.howsub li{margin-bottom:8px}
+.howsub code{background:var(--gold-soft);color:var(--plum);padding:2px 8px;border-radius:6px;overflow-wrap:anywhere}
+@media (max-width:920px){.mod{grid-template-columns:44px 1fr;row-gap:8px}.mod .open,.mod .open.sbm{grid-column:2;justify-self:start}.mod .no{grid-row:1;align-self:start}}
+
+/* further reading (weekly) */
+.mod .open.alt{color:var(--muted);text-decoration-color:var(--line)}
+.rintro{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;margin-bottom:28px;font-size:16.5px}
+.check{background:var(--gold-soft);border-radius:var(--r);padding:20px 24px;font-size:16px}
+.check h3{font-size:1.1rem;margin-bottom:8px}
+.check ul{margin:0;padding-left:18px}
+.check li{margin-bottom:4px}
+.rterm{border:1px solid var(--line);border-radius:var(--r);margin-bottom:14px;background:var(--card);overflow:hidden}
+.rterm summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:var(--head);font-weight:700;font-size:1.3rem;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.rterm summary::-webkit-details-marker{display:none}
+.rterm summary::after{content:"+";font-family:var(--display);color:var(--plum);font-size:1.4rem;line-height:1}
+.rterm[open] summary::after{content:"\2013"}
+.rterm summary span{font-family:var(--display);font-weight:600;font-size:14px;color:var(--muted);margin-left:auto}
+.rterm[open] summary{border-bottom:1px solid var(--line);background:#fdf9f8}
+.rgrid{padding:6px 22px 10px}
+.rblock{padding:18px 0;border-bottom:1px dashed var(--line);scroll-margin-top:80px}
+.rblock:last-child{border:0}
+.rblock h4{font-size:1.12rem;margin-bottom:10px}
+.rblock h4 span{display:inline-block;font-family:var(--display);font-size:13px;font-weight:700;background:var(--plum);color:#fff;border-radius:999px;padding:2px 10px;margin-right:10px;vertical-align:2px}
+.rl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rl li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;background:#fff}
+.rl a{font-family:var(--head);font-weight:700;font-size:1.04rem;line-height:1.3;color:var(--plum);text-decoration-color:var(--marigold);text-underline-offset:3px}
+.rl .pub{font-family:var(--display);font-size:13.5px;color:var(--muted);margin:4px 0 6px}
+.rl .why{font-size:15.5px;line-height:1.5}
+@media (max-width:920px){.rintro{grid-template-columns:1fr}.rl{grid-template-columns:1fr}}
+@media print{.rterm{break-inside:avoid}details.rterm>div{display:block}}
+
+/* ===== Seasonal artistry (Christmas -> New Year -> Lunar New Year), added by assets/season.js ===== */
+.hero.has-season .wrap{position:relative;z-index:2}
+.season-layer{position:absolute;left:0;right:0;bottom:0;z-index:1;pointer-events:none;overflow:hidden}
+.season-snow{position:absolute;inset:0;width:100%;height:100%}
+.season-wave{position:absolute;top:0;left:0;right:0;height:44px}
+.season-wave svg{display:block}
+.season-wave .lt{animation:season-glow 3.2s ease-in-out infinite}
+.season-wave .lt:nth-of-type(3n){animation-delay:1.1s}
+.season-wave .lt:nth-of-type(3n+1){animation-delay:2.1s}
+@keyframes season-glow{0%,100%{opacity:1}50%{opacity:.4}}
+.season-bubble{position:relative;display:inline-block;margin:26px auto 16px;padding:9px 20px;border-radius:18px;background:#fffaf0;color:var(--plum);font-family:var(--display);font-size:15.5px;line-height:1.35;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.season-bubble b{font-weight:700;margin-right:4px}
+.season-bubble span{color:#7a4a3a}
+.season-bubble::after{content:"";position:absolute;left:28px;bottom:-9px;border:10px solid transparent;border-bottom:0;border-top-color:#fffaf0}
+.season-lunar .season-bubble{background:#c8102e;color:#fff;border:1.5px solid #f2b705}
+.season-lunar .season-bubble span{color:#ffe7a3}
+.season-lunar .season-bubble::after{border-top-color:#c8102e}
+.season-tag{position:absolute;top:20px;width:168px;display:none}
+.season-tag-l{left:max(20px,calc((100% - 1180px)/2))}
+.season-tag-r{right:max(20px,calc((100% - 1180px)/2))}
+.season-tag .str{display:block;width:1.5px;height:26px;margin:0 auto;background:#f2b705}
+.season-tag .card{position:relative;background:#fdf1cf;color:#3a1218;border-radius:6px 6px 10px 10px;padding:18px 14px 12px;font-family:var(--display);font-size:13px;line-height:1.35;box-shadow:0 8px 20px rgba(0,0,0,.25);transform:rotate(-2deg)}
+.season-tag-r .card{transform:rotate(2deg)}
+.season-tag .card::before{content:"";position:absolute;top:6px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--plum);box-shadow:0 0 0 2px #f2b705}
+.season-tag .k{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8a5a2b;margin-bottom:4px}
+.season-tag .w{display:block;font-family:var(--head);font-size:1.9rem;line-height:1.1;color:#9b1c2c}
+.season-tag .g{display:block;color:#5a3a30;margin-top:2px}
+.season-tag ol{margin:2px 0 6px;padding-left:16px}
+.season-tag li{margin-bottom:2px}
+.season-tag p{margin:0 0 6px}
+.season-tag .m{display:block;border-top:1px dashed #d8b980;padding-top:5px;font-size:11.5px;color:#8a5a2b}
+.season-lunar .season-tag .card{background:#c8102e;color:#fff4d6}
+.season-lunar .season-tag .card::before{background:#f2b705;box-shadow:0 0 0 2px #fff4d6}
+.season-lunar .season-tag .k,.season-lunar .season-tag .m{color:#ffd36b;border-color:#f2b705}
+.season-lunar .season-tag .g{color:#ffe7a3}
+.season-lunar .season-tag .w.fu{font-size:3rem;color:#f2b705;text-align:center;transform:rotate(180deg)}
+@media (min-width:1240px){.season-tag{display:block}}
+@media (max-width:700px){.season-bubble{font-size:14px;margin-top:22px}}
+@media (prefers-reduced-motion:reduce){.season-wave .lt{animation:none}}
+@media print{.season-layer,.season-bubble{display:none}}
+
+.start .doc .go2{display:block;margin-top:10px;font-family:var(--display,system-ui);font-weight:600;font-size:15.5px}
+.start .doc .go2 a{color:var(--plum,#5c0f1c);text-decoration:none;border-bottom:2px solid var(--marigold,#f2b705);padding-bottom:1px}
+.start .doc .go2 a:hover{color:#000}
+.start div.doc .go2:first-of-type{margin-top:auto}
+
+.season-tag .w.sm{font-size:1.25rem;line-height:1.2;margin:2px 0}
+.season-tag .w.cj{font-size:3rem;color:#f2b705;text-align:center}
+.mod .lk .open.alt{order:5}
+
+/* ---------- banner: title over the panorama ---------- */
+.hero.banner .stage{position:relative;max-width:1400px;margin:0 auto}
+.hero.banner .stage picture{max-width:none}
+.hero.banner .stage::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 46% 40% at 50% 47%,rgba(30,4,8,.72) 0%,rgba(30,4,8,.45) 45%,rgba(30,4,8,0) 78%)}
+.overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 4%;transform:translateY(-3%)}
+.overlay .code{font-family:"Cinzel",Georgia,serif;font-weight:700;letter-spacing:.42em;padding-left:.42em;
+  font-size:clamp(.8rem,1.9vw,1.55rem);color:#fbe7a6;text-shadow:0 2px 6px rgba(0,0,0,.85);margin:0 0 .25em}
+.overlay .code::before,.overlay .code::after{content:"";display:inline-block;vertical-align:middle;width:clamp(18px,4vw,64px);height:1px;margin:0 .7em;
+  background:linear-gradient(90deg,rgba(242,183,5,0),#f2d27a,rgba(242,183,5,0))}
+.overlay .big{margin:0;font-family:"Cinzel Decorative","Cinzel",Georgia,serif;font-weight:900;line-height:1.02;letter-spacing:.02em;
+  font-size:clamp(1.9rem,6.6vw,5.6rem);
+  background:linear-gradient(180deg,#fff6d6 0%,#f7d77b 38%,#d79a1c 62%,#fbe3a0 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 2px rgba(40,6,10,.9)) drop-shadow(0 0 18px rgba(0,0,0,.55))}
+.overlay .tag{margin:.55em 0 0;font-family:var(--head);font-style:italic;color:#fff3dc;font-size:clamp(.78rem,1.6vw,1.3rem);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+@media (max-width:700px){.hero.banner .stage::after{background:radial-gradient(ellipse 70% 52% at 50% 48%,rgba(30,4,8,.75),rgba(30,4,8,0) 85%)}}
+.mod.wl{grid-template-columns:64px minmax(0,1fr) minmax(0,1.05fr)}
+.mod .lk{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:flex-end}
+.mod .lk .open{grid-column:auto;justify-self:auto;white-space:nowrap}
+.mod .lk .sbm{order:9}
+@media (max-width:920px){.mod.wl{grid-template-columns:44px 1fr}.mod .lk{grid-column:2;justify-content:flex-start}}
+.mod .open.qz{background:var(--gold-soft)}
+.mod .open.vid{background:#f8efee}
+.texts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:8px}
+.texts a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;background:#fff}
+.texts a:hover{border-color:var(--plum-2)}
+.texts b{display:block;font-family:var(--head)}
+.texts span{display:block;font-size:15px;color:var(--muted)}
+/* ---------- deadlines and task buttons ---------- */
+.due{font-family:var(--display);font-size:13px;font-weight:700;color:var(--plum);background:var(--gold-soft);border:1px solid #ecd48a;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.mod .lk .act{order:9;display:inline-flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:flex-end}
+@media (max-width:920px){.mod .lk .act{justify-content:flex-start}}
+.mod .lk .open.task{background:#fff;color:var(--plum);text-decoration:none;padding:6px 14px;border-radius:999px;border:1.5px solid var(--plum)}
+.mod .lk .open.task:hover{background:var(--plum);color:#fff}
+.tpage .open,.pol .open{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.tpage .open.alt{color:var(--muted);text-decoration-color:var(--line)}
+.mod{scroll-margin-top:84px}
+.mod:target{box-shadow:inset 0 0 0 3px var(--marigold)}
+.pol .open{display:inline-block;margin-top:12px}
+.pfl{margin:8px 0 8px 18px;padding:0}.pfl li{margin:3px 0}.pol code{font-size:13px;background:#fff4d6;padding:1px 5px;border-radius:4px;word-break:break-all}
+/* ---------- tasks page ---------- */
+.tpage{padding:56px 0 12px}
+.tterm{font-size:clamp(1.5rem,3vw,2rem);margin:44px 0 16px;color:var(--plum)}
+.tterm span{display:block;font-family:var(--display);font-size:14px;font-weight:600;color:var(--muted);letter-spacing:.04em;margin-top:4px}
+.tcard{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;margin-bottom:18px;scroll-margin-top:84px}
+.tcard:target{box-shadow:0 0 0 3px var(--marigold)}
+.thd{display:flex;gap:16px;align-items:center;margin-bottom:6px}
+.thd .no{font-family:var(--display);font-weight:700;font-size:1.6rem;color:var(--marigold);min-width:2.2ch}
+.thd .wk{font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.thd h3{margin:2px 0 0}
+.tsec h4{font-size:1.05rem;margin:16px 0 6px;color:var(--plum)}
+.tsec ol{margin:0;padding-left:22px}.tsec li{margin-bottom:6px;font-size:16.5px}
+.tsec table{border-collapse:collapse;width:100%;max-width:560px;font-size:16px}
+.tsec td{padding:7px 0;border-bottom:1px solid var(--line)}
+.tsec td:last-child{text-align:right;font-family:var(--display);font-weight:700;color:var(--plum);width:5em}
+.tsec tr.tot td{border-bottom:0;border-top:2px solid var(--plum);font-weight:700;padding-top:9px}
+.tsec code{font-size:14.5px;word-break:break-all}
+.tft{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.tdue{font-size:15px;color:var(--muted);margin-right:auto}
+.tdue b{color:var(--plum);font-family:var(--display)}
+.tft .open.subm{background:var(--plum);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px}
+.tft .open.subm:hover{background:var(--plum-2)}
+.tjump{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.hero.banner h1.ttl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<style>
+/* ---------- PHDENG 3316 additions ---------- */
+.roadmap.two{grid-template-columns:repeat(2,1fr)}
+.wkslot .dt{display:inline-block;font-family:var(--display);font-size:12.5px;font-weight:700;background:var(--gold-soft);color:var(--plum);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:1px}
+.wkslot.ex .dt{background:rgba(255,255,255,.16);color:#fff}
+.mod .open.off{color:var(--muted);text-decoration:none;cursor:default;font-weight:600;font-style:italic}
+.cal{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;font-family:var(--display);font-size:15.5px}
+.cal th{background:var(--plum);color:#fff;text-align:left;padding:10px 14px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.cal td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top}
+.cal td.d{white-space:nowrap;font-weight:700;color:var(--plum);width:1%}
+.cal td.d small{display:block;font-weight:600;color:var(--muted);font-size:12.5px}
+.cal tr.live td{background:var(--gold-soft)}
+.cal tr.big td{background:#fcf1f1}
+.cal .p{font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.scale{width:100%;max-width:560px;border-collapse:collapse;font-family:var(--display);font-size:15.5px;margin-top:10px}
+.scale td,.scale th{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
+.scale th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.scale tr.pass td{background:var(--gold-soft);font-weight:700}
+.calnote{font-family:var(--display);font-size:15px;color:var(--muted);margin:10px 0 0}
+@media (max-width:920px){.roadmap.two{grid-template-columns:1fr}.cal td{padding:9px 10px}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">PHDENG 3316</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#professor">Professor</a></li>
+      <li><a href="#start">Start here</a></li>
+      <li><a href="#calendar">Calendar</a></li>
+      <li><a href="#modules">Modules</a></li>
+      <li><a href="tasks.html">Tasks</a></li>
+      <li><a href="#grading">Grading</a></li>
+      <li><a href="scores.html">My Scores</a></li>
+      <li><a href="#policies">Policies</a></li>
+      <li><a href="#readings">Readings</a></li>
+      <li><a href="#further">Further reading</a></li>
+      <li><a href="#tools">Research tools</a></li>
+      <li><a href="#consultation">Consultation</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero banner" id="top">
+  <div class="stage">
+    <picture>
+      <source media="(max-width:700px)" srcset="assets/hero-sm.jpg">
+      <img class="bannerimg" src="assets/hero.jpg" width="2000" height="750" alt="A glowing globe criss-crossed with lines of light, framed by landmarks from around the world: the Statue of Liberty, Big Ben, the Eiffel Tower, the Sydney Opera House, a Chinese pagoda, the Taj Mahal, the Petronas Towers and a Philippine baroque church. In front, eight students of different backgrounds look up at the globe, between a stack of books and an open book.">
+    </picture>
+    <div class="overlay" aria-hidden="true">
+      <p class="code">PHDENG 3316</p>
+      <p class="big">World Englishes</p>
+      <p class="tag">Whose English? Philippine English in a world of Englishes</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="titleblock">
+      <p class="course"><b>PHDENG 3316</b> &nbsp;3 units &nbsp;|&nbsp; Doctoral seminar &nbsp;|&nbsp; 2nd Semester, AY 2026–2027</p>
+      <h1 class="ttl">World Englishes</h1>
+      <p class="lede">Class site for doctoral students taking PHDENG 3316 at the Graduate School of Education, University of Perpetual Help System DALTA, Las Piñas Campus. The course runs for one month: four live online sessions, independent study between them, and a research colloquium. Everything you need is here.</p>
+    </div>
+    <div class="btns">
+      <a class="btn solid" href="#start">Start here</a>
+      <a class="btn ghost" href="#calendar">See the month</a>
+      <a class="btn ghost" href="#modules">Go to the modules</a>
+    </div>
+  </div>
+</header>
+
+<div class="facts">
+  <dl class="wrap">
+    <div><dt>Course</dt><dd>PHDENG 3316 · 3 units<br>Doctor of Philosophy in Education</dd></div>
+    <div><dt>Delivery</dt><dd>One month · 4 live online sessions (3 hours each)<br>plus a research colloquium</dd></div>
+    <div><dt>Professor</dt><dd>Carlo S. Villalona, LPT, PhD</dd></div>
+    <div><dt>Major exams</dt><dd>Midterm, released Day 13<br>Final, released Day 29 · 72-hour take-home</dd></div>
+  </dl>
+</div>
+
+<aside class="notice" aria-label="Important note on deadlines"><div class="wrap">
+  <strong>This website is the official reference for dates.</strong>
+  <span>Deadlines are counted in days from Live Session 1 (Day 1). If a date in a module, a slide deck or any other file differs from what is shown here, follow this website.</span>
+</div></aside>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section id="about"><div class="wrap">
+  <div class="head">
+    <h2>About the course</h2>
+    <p>English is now used by far more people as a second or additional language than as a first. This seminar asks how English spread and diversified, how scholars model and describe its many varieties, and who gets to decide what counts as “good” English.</p>
+  </div>
+  <div class="about">
+    <div class="prose">
+      <p>The course works through the World Englishes paradigm and its neighbours: English as a Lingua Franca, English as an International Language and Global Englishes. You will trace the history of English from Britain to its two diasporas, follow its arrival in the Philippines through American colonial schooling, and test the major models used to describe it, from Kachru’s Three Concentric Circles to Schneider’s Dynamic Model and the EIF Model.</p>
+      <p>Philippine English sits at the centre of the work. You will describe its phonological, lexico-grammatical and pragmatic features with real data, using ICE-Philippines and GloWbE, and analyze code-switching and translanguaging in Philippine classrooms and online. You will then turn to the hard questions: standards and codification, native-speakerism, language attitudes, language-in-education policy after RA 12027, and the varieties that generative AI treats as “errors.”</p>
+      <p>This is a research seminar. Every task is an output you could build on: a corpus study, a discourse analysis, a policy brief, a pedagogical proposal, and an original empirical paper written to journal-submission standard and presented at the closing colloquium.</p>
+    </div>
+    <div class="aside">
+      <h3>Why it matters in your work</h3>
+      <p>Most of you teach English, lead schools or shape curricula in multilingual settings. The course gives you the evidence and the frameworks to decide which English to teach, how to assess it fairly, and how to answer policy that treats local Englishes as deficient.</p>
+      <h3>How the month runs</h3>
+      <p>Four live online sessions on MS Teams, one a week, each covering four or five syllabus weeks. Between sessions you study the module, read the core texts, take a short quiz and write the task. The month closes with the research colloquium and the Final Examination.</p>
+      <h3>What you will produce</h3>
+      <ul>
+        <li>Language biography and critical reading response</li>
+        <li>Model critique paper</li>
+        <li>Corpus mini-study</li>
+        <li>Discourse data analysis</li>
+        <li>Policy brief</li>
+        <li>Pedagogical proposal with an AI audit</li>
+        <li>Original research paper and colloquium presentation</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">How the month is built</h3>
+  <p class="subp">Two grading periods, two live sessions each. Each session has its own module, which covers the syllabus content for four or five weeks.</p>
+  <div class="levels">
+    <article class="level"><span class="lv">Midterm · Session 1 · Weeks 1–4</span><h3>Englishes in the world</h3><p>Your English as data, the spread of English, English in the Philippines, and Kachru’s Three Circles.</p></article>
+    <article class="level"><span class="lv">Midterm · Session 2 · Weeks 5–8</span><h3>Modelling and describing</h3><p>The Dynamic and EIF Models, ELF, EIL and Global Englishes, language ecology, features of Philippine English, and the corpus lab.</p></article>
+    <article class="level"><span class="lv">Final · Session 3 · Weeks 10–13</span><h3>Englishes in contact</h3><p>Bilingualism, code-switching and translanguaging, pidgins and creoles, language shift, and the politics of standards.</p></article>
+    <article class="level"><span class="lv">Final · Session 4 · Weeks 14–18</span><h3>Whose English?</h3><p>Attitudes, native-speakerism, language policy, Global Englishes teaching, AI and linguistic bias, and the colloquium.</p></article>
+  </div>
+  <ol class="chain" aria-label="Course progression">
+    <li>Diasporas</li><li>Thomasites</li><li>Three Circles</li><li>Dynamic Model</li><li>EIF</li><li>ELF · EIL</li><li>ICE-PHI</li><li>Code-switching</li><li>Translanguaging</li><li>Creoles</li><li>Standards</li><li>RA 12027</li><li>GELT</li><li>AI bias</li>
+  </ol>
+
+  <h3 class="sub">How it is taught</h3>
+  <p class="subp">Research-based and output-based seminars. The live sessions introduce and debate the ideas; the modules and readings carry the depth.</p>
+  <ul class="chips">
+    <li>Live seminars on MS Teams</li><li>Session decks and module PDFs</li><li>Language biography circle</li><li>Seminar debate on the models</li><li>Hands-on corpus laboratory</li><li>Accent and feature listening</li><li>Discourse data workshop</li><li>Attitude instrument design</li><li>Policy roundtable</li><li>AI output audit</li><li>Session quizzes on Google Forms</li><li>Conference-style colloquium</li>
+  </ul>
+
+  <h3 class="sub" id="outcomes">Course learning outcomes</h3>
+  <p class="subp">By the end of the course, you should be able to do the following, as stated in the approved syllabus.</p>
+  <ol class="clos">
+    <li><span class="n">CLO 1</span><div><b>Models and paradigms</b><span>Critically evaluate the theoretical models, key constructs and competing paradigms (World Englishes, ELF, EIL and Global Englishes) used to describe the spread and diversification of English.</span></div></li>
+    <li><span class="n">CLO 2</span><div><b>History and contact</b><span>Analyze the historical, sociopolitical and contact-linguistic processes that gave rise to postcolonial and emerging Englishes, with particular reference to Philippine English and other Asian Englishes.</span></div></li>
+    <li><span class="n">CLO 3</span><div><b>Research methods</b><span>Examine authentic linguistic data from selected varieties using appropriate corpus-based, attitudinal and discourse-analytic research methods.</span></div></li>
+    <li><span class="n">CLO 4</span><div><b>Standards, ownership and policy</b><span>Appraise issues of standards, norms, ownership, native-speakerism and language policy, including AI-mediated communication, and their consequences for English language education in multilingual settings.</span></div></li>
+    <li><span class="n">CLO 5</span><div><b>Research and pedagogy</b><span>Design and communicate original research and Global Englishes-informed pedagogical proposals that contribute to scholarship and to inclusive, context-responsive language teaching in the Philippines and beyond.</span></div></li>
+  </ol>
+</div></section>
+
+<!-- ============ PROFESSOR ============ -->
+<section id="professor"><div class="wrap">
+  <div class="head">
+    <h2>Your professor</h2>
+  </div>
+  <div class="prof">
+    <figure class="portrait"><img src="assets/professor.jpg" width="720" height="900" alt="Portrait of Carlo S. Villalona, LPT, PhD"></figure>
+    <div class="bio">
+      <h3 class="nm">Carlo S. Villalona, LPT, PhD</h3>
+      <p class="role">Professor, PHDENG 3316 · Graduate School of Education, UPHSD</p>
+      <p>An applied linguist and academic leader with more than 20 years of experience across higher education and international K–12 schooling, in the Philippines and overseas. His work has moved between the classroom and academic leadership: university teaching and curriculum coordination, curriculum and instruction, and senior school leadership, including service as a deputy headmaster and as head of an International Baccalaureate school.</p>
+      <p>Language has been at the centre of that work. He holds a PhD in Applied Linguistics and has spent his career teaching English and training teachers of English in multilingual classrooms, which is where the questions of this course are lived every day. He teaches in the Graduate School and the undergraduate programs of UPHSD, and prepares international learners for IELTS, TOEFL iBT and the Digital SAT.</p>
+      <div class="creds">
+        <div><h4>Education</h4><ul>
+          <li>PhD in Applied Linguistics</li>
+          <li>MAEd in English Language and Literature Teaching</li>
+          <li>BSEd in English, cum laude</li>
+        </ul></div>
+        <div><h4>Areas of practice</h4><ul>
+          <li>Language education and applied linguistics</li>
+          <li>English proficiency test preparation</li>
+          <li>Curriculum design and academic quality assurance</li>
+          <li>Accreditation and program documentation</li>
+          <li>School and higher-education leadership</li>
+        </ul></div>
+        <div><h4>Certifications</h4><ul>
+          <li>TESOL/TEFL Trainer</li>
+          <li>Diploma in TESOL</li>
+          <li>Highfield Level 4 Education and Training</li>
+          <li>Co-Active Coaching</li>
+        </ul></div>
+        <div><h4>Contact</h4><ul>
+          <li>carlo.villalon@perpetualdalta.edu.ph<span>Official course communication goes through this address and MS Teams.</span></li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ START HERE ============ -->
+<section id="start"><div class="wrap">
+  <div class="head">
+    <h2>Start here</h2>
+    <p>Read the one-page overview first. It gives you the whole course at a glance. Everything else is listed in the order you will need it.</p>
+  </div>
+  <div class="start">
+    <a class="doc first" href="https://docs.google.com/document/d/1bD97q8Jk9NOnwhUCEOckX5BSNQcFRMs5TPkLAoX3EpU/view" target="_blank" rel="noopener">
+      <span class="n">Read this first</span>
+      <h3>Course Syllabus Overview</h3>
+      <p>One page: what the course is about, what you will be able to do by the end, the 18-week roadmap, how you are graded, and the core readings.</p>
+      <span class="go">Open the overview</span>
+    </a>
+    <a class="doc" href="https://drive.google.com/file/d/1cuvoIvqIxIfCbRsmM9YWSm4uF28GWe3K/view" target="_blank" rel="noopener">
+      <h3>Full course syllabus</h3>
+      <p>The approved syllabus with the learning outcomes, topics, activities and assessments for every unit, and the full reference list.</p>
+      <span class="go">Open the syllabus</span>
+    </a>
+    <a class="doc" href="#calendar">
+      <h3>The month at a glance</h3>
+      <p>Every live session, deadline, quiz and examination, counted in days from Live Session 1.</p>
+      <span class="go">See the calendar</span>
+    </a>
+    <a class="doc" href="#modules">
+      <h3>Modules</h3>
+      <p>Four modules, one for each live session. Study the module and the core readings between sessions.</p>
+      <span class="go">Go to the modules</span>
+    </a>
+    <a class="doc" href="tasks.html">
+      <h3>Tasks and rubrics</h3>
+      <p>Full instructions and analytic rubrics for Tasks 1–6, the proposal checkpoint, the research paper, the colloquium and the examination essays.</p>
+      <span class="go">Open the tasks</span>
+    </a>
+    <a class="doc" href="https://drive.google.com/drive/folders/10v585R-IqzTGHqthfIjYOIWKwiEAnlHm" target="_blank" rel="noopener">
+      <h3>Session slides</h3>
+      <p>The slide deck for each of the four live sessions.</p>
+      <span class="go">Open the slides folder</span>
+    </a>
+    <div class="doc">
+      <h3>Attendance sheet</h3>
+      <p>Find your row and fill in your student ID, name, program and the working email you actually check. Attendance at each live session and the colloquium is recorded as P (present), L (late) or A (absent).</p>
+      <span class="go2"><a href="https://docs.google.com/spreadsheets/d/1ZOIeisnbJoUtPf4pxpR4lErNCYgw6aMUKFw2DkOu6y4/edit?usp=sharing" target="_blank" rel="noopener">Open the attendance sheet</a></span>
+    </div>
+    <a class="doc" href="scores.html">
+      <h3>My Scores</h3>
+      <p>See your own scores, your professor’s feedback, your running Midterm and Final grades and your projected course grade. You need your student number and your private access code.</p>
+      <span class="go">Check my scores</span>
+    </a>
+    <a class="doc" href="#consultation">
+      <h3>Questions?</h3>
+      <p>Message your professor on MS Teams, or set an on-campus appointment.</p>
+      <span class="go">See consultation hours</span>
+    </a>
+  </div>
+</div></section>
+
+<!-- ============ CALENDAR ============ -->
+<section id="calendar"><div class="wrap">
+  <div class="head">
+    <h2>The month at a glance</h2>
+    <p>The course runs over one month with one live session a week. Day 1 is the day of Live Session 1. No two major outputs fall due on the same day.</p>
+  </div>
+  <table class="cal">
+    <thead><tr><th>Day</th><th>What happens</th><th>Period</th></tr></thead>
+    <tbody><tr class="live"><td class="d">Day 1<small data-day="1"></small></td><td>Live Session 1 · syllabus Weeks 1–4 · <i>Module 1 released</i></td><td class="p">Midterm</td></tr><tr class=""><td class="d">Day 5<small data-day="5"></small></td><td>Task 1 due · Language Biography and Critical Reading Response</td><td class="p">Midterm</td></tr><tr class=""><td class="d">Day 7<small data-day="7"></small></td><td>Quiz 1 closes</td><td class="p">Midterm</td></tr><tr class="live"><td class="d">Day 8<small data-day="8"></small></td><td>Live Session 2 · syllabus Weeks 5–8 · <i>Module 2 released</i></td><td class="p">Midterm</td></tr><tr class=""><td class="d">Day 10<small data-day="10"></small></td><td>Task 2 due · Model Critique Paper</td><td class="p">Midterm</td></tr><tr class=""><td class="d">Day 12<small data-day="12"></small></td><td>Quiz 2 closes</td><td class="p">Midterm</td></tr><tr class="big"><td class="d">Day 13<small data-day="13"></small></td><td>Task 3 due · Corpus Mini-Study · Midterm Examination released</td><td class="p">Midterm</td></tr><tr class="live"><td class="d">Day 15<small data-day="15"></small></td><td>Live Session 3 · syllabus Weeks 10–13 · <i>Module 3 released</i></td><td class="p">Final</td></tr><tr class="big"><td class="d">Day 16<small data-day="16"></small></td><td>Midterm Examination due (72-hour window)</td><td class="p">Midterm</td></tr><tr class=""><td class="d">Day 17<small data-day="17"></small></td><td>Research proposal checkpoint due · feedback within 48 hours</td><td class="p">Final</td></tr><tr class=""><td class="d">Day 20<small data-day="20"></small></td><td>Task 4 due · Discourse Data Analysis · Quiz 3 closes</td><td class="p">Final</td></tr><tr class="live"><td class="d">Day 22<small data-day="22"></small></td><td>Live Session 4 · syllabus Weeks 14–17 · <i>Module 4 released</i></td><td class="p">Final</td></tr><tr class=""><td class="d">Day 24<small data-day="24"></small></td><td>Task 5 due · Policy Brief</td><td class="p">Final</td></tr><tr class=""><td class="d">Day 26<small data-day="26"></small></td><td>Task 6 due · Pedagogical Proposal and AI audit · Quiz 4 closes</td><td class="p">Final</td></tr><tr class=""><td class="d">Day 28<small data-day="28"></small></td><td>Final research paper due</td><td class="p">Final</td></tr><tr class="live"><td class="d">Day 29<small data-day="29"></small></td><td>Research colloquium (syllabus Week 18) · Final Examination released</td><td class="p">Final</td></tr><tr class="big"><td class="d">Day 31<small data-day="31"></small></td><td>Final Examination due (72-hour window) · colloquium peer reviews due</td><td class="p">Final</td></tr></tbody>
+  </table>
+  <p class="calnote" id="calstate">Session dates are confirmed in Live Session 1 and posted in your Teams class group. Once they are set, the actual dates appear here.</p>
+
+  <h3 class="sub">The 18-week syllabus, in four sessions</h3>
+  <p class="subp">The approved syllabus is written for 18 weeks. This course compresses it into one month, so each live session and module covers several syllabus weeks.</p>
+  <div class="roadmap two">
+    <article class="term"><header><span class="wk">Weeks 1–9 · Sessions 1–2</span><h3>Midterm period</h3></header>
+      <div class="wkslot"><span class="w">Week 1</span>Orientation · language biographies · course outputs and AI-use policy<span class="out">Session 1 · Module 1</span></div>
+      <div class="wkslot"><span class="w">Week 2</span>The spread of English · the two diasporas of English<span class="out">Session 1 · Module 1</span></div>
+      <div class="wkslot"><span class="w">Week 3</span>English in the Philippines · the rise of Philippine English<span class="out">Session 1 · Module 1</span></div>
+      <div class="wkslot"><span class="w">Week 4</span>World English vs. World Englishes · Kachru’s Three Concentric Circles<span class="out">Session 1 · Module 1 · Task 1</span></div>
+      <div class="wkslot"><span class="w">Week 5</span>Dynamic Model · EIF Model · ELF, EIL and Global Englishes<span class="out">Session 2 · Module 2 · Task 2</span></div>
+      <div class="wkslot"><span class="w">Week 6</span>Language ecology · mother tongue, L1 and L2 · communicative competence<span class="out">Session 2 · Module 2</span></div>
+      <div class="wkslot"><span class="w">Week 7</span>Features of Englishes · Philippine and Asian Englishes<span class="out">Session 2 · Module 2</span></div>
+      <div class="wkslot"><span class="w">Week 8</span>Corpus lab · ICE-Philippines and GloWbE<span class="out">Session 2 · Module 2 · Task 3</span></div>
+      <div class="wkslot ex"><span class="w">Week 9</span><b>Midterm Examination</b><span class="out" style="color:#f1d9d6">Take-home: 30 multiple-choice items and two essays</span></div>
+    </article>
+    <article class="term"><header><span class="wk">Weeks 10–18 · Sessions 3–4</span><h3>Final period</h3></header>
+      <div class="wkslot"><span class="w">Week 10</span>Bilingualism, multilingualism and diglossia · code-switching<span class="out">Session 3 · Module 3 · Task 4</span></div>
+      <div class="wkslot"><span class="w">Week 11</span>Translanguaging · communities of practice<span class="out">Session 3 · Module 3</span></div>
+      <div class="wkslot"><span class="w">Week 12</span>Pidgins and creoles · language shift and revitalization<span class="out">Session 3 · Module 3</span></div>
+      <div class="wkslot"><span class="w">Week 13</span>Standards, norms and codification · national vs. official languages<span class="out">Session 3 · Module 3 · proposal checkpoint</span></div>
+      <div class="wkslot"><span class="w">Week 14</span>Language attitudes · linguistic (in)security<span class="out">Session 4 · Module 4</span></div>
+      <div class="wkslot"><span class="w">Week 15</span>Native-speakerism · language policy and RA 12027<span class="out">Session 4 · Module 4 · Task 5</span></div>
+      <div class="wkslot"><span class="w">Week 16</span>Global Englishes language teaching and assessment<span class="out">Session 4 · Module 4 · Task 6</span></div>
+      <div class="wkslot"><span class="w">Week 17</span>Digital Englishes · generative AI and linguistic bias<span class="out">Session 4 · Module 4</span></div>
+      <div class="wkslot ex"><span class="w">Week 18</span><b>Research colloquium · Final Examination</b><span class="out" style="color:#f1d9d6">Research paper presentation, then the take-home examination</span></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- ============ MODULES ============ -->
+<section id="modules"><div class="wrap">
+  <div class="head">
+    <h2>Modules</h2>
+    <p>Each module has its live-session slides, the module PDF, a short quiz, and the task or tasks it leads to. Skim the module before the session, then study it in depth before the next one.</p>
+  </div>
+  <div class="howsub">
+    <h3>How to submit your work</h3>
+    <ol>
+      <li>Click the task button next to the module to see the full instructions, the rubric and the deadline. Every task is individual work.</li>
+      <li>Save your work as a <b>PDF</b> and name it with your surname and the task, exactly as shown under the module. For example, Juan Dela Cruz names his Task 2 paper <code>DelaCruz_Task2.pdf</code>. A two-word surname is joined, with no spaces.</li>
+      <li>End every submission with an <b>AI-use statement</b>: name the tool and what you used it for, or write “No AI tools were used.”</li>
+      <li>Click <b>Submit</b> and upload your file into that task’s folder. Where a task also needs data files, transcripts, consent forms or a search log, upload them to the same folder with the same surname at the start of each file name. Upload only your own files.</li>
+    </ol>
+  </div>
+  <div class="mods">
+    <div class="wkrow">Midterm period · Weeks 1–9 · Sessions 1–2</div><div class="mod wl" id="m-01"><span class="no">01</span><span class="t">Englishes in the World: Spread, History, and the Three Circles<span class="s">Live Session 1 (<span class="dt" data-day="1">Day 1</span>) · syllabus Weeks 1–4 · Your English as data · the two diasporas of English · how English came to the Philippines · World English vs. World Englishes and Kachru’s Three Circles</span><span class="tk"><b>Task 1</b>: Language Biography and Critical Reading Response (50 points)</span><span class="fn">Name your file: <code>Lastname_Task1.pdf</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/11Z3GRjBMQ1A3QgAizBlwbASJZ14H1InTGgcsbQ3nz_Y/view" target="_blank" rel="noopener">Session 1 slides</a><a class="open" href="https://drive.google.com/file/d/1S9S4IbFqa8miBXcS4byaz2bMFYOpGUqn/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="open off">Quiz 1 closes Day 7 · link in Teams</span><a class="open alt" href="#r-m1">Further reading</a><span class="act"><span class="due">Task 1 due <span class="dt" data-day="5">Day 5</span></span><a class="open task" href="tasks.html#t1">Task 1</a><a class="open sbm" href="https://drive.google.com/drive/folders/1jXUf4ElCjLVbClDIkvMjtwJth_RMUAvU" target="_blank" rel="noopener">Submit</a></span></span></div><div class="mod wl" id="m-02"><span class="no">02</span><span class="t">Modelling and Describing Englishes: From the Dynamic Model to Corpus Evidence<span class="s">Live Session 2 (<span class="dt" data-day="8">Day 8</span>) · syllabus Weeks 5–8 · The Dynamic Model, the EIF Model, ELF, EIL and Global Englishes · the language ecology of the Filipino learner · features of Philippine and Asian Englishes · corpus lab with ICE-Philippines and GloWbE</span><span class="tk"><b>Task 2</b>: Model Critique Paper (100 points) · <b>Task 3</b>: Corpus Mini-Study: Features of Philippine English (100 points)</span><span class="fn">Name your file: <code>Lastname_Task2.pdf</code> · <code>Lastname_Task3.pdf</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1SETPCL_lQQ5sUFStZfbMX5De1aRQDv2eYCS-CirKkTM/view" target="_blank" rel="noopener">Session 2 slides</a><a class="open" href="https://drive.google.com/file/d/1QJoehEC-djNyZUshbXklTn04yjKeiumw/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="open off">Quiz 2 closes Day 12 · link in Teams</span><a class="open alt" href="#r-m2">Further reading</a><span class="act"><span class="due">Task 2 due <span class="dt" data-day="10">Day 10</span></span><a class="open task" href="tasks.html#t2">Task 2</a><span class="due">Task 3 due <span class="dt" data-day="13">Day 13</span></span><a class="open task" href="tasks.html#t3">Task 3</a><a class="open sbm" href="https://drive.google.com/drive/folders/1Y-9TGBDxNd-3hBbLwiTraPiuGocnM1-e" target="_blank" rel="noopener">Submit Task 2</a><a class="open sbm" href="https://drive.google.com/drive/folders/1SBmXWdz8Mt2veSbGVr9dMyVwTG5N7Kh6" target="_blank" rel="noopener">Submit Task 3</a></span></span></div><div class="mod wl" id="m-mx"><span class="no">MX</span><span class="t">Midterm Examination<span class="s">Released <span class="dt" data-day="13">Day 13</span>, due <span class="dt" data-day="16">Day 16</span> · 72-hour take-home · syllabus Week 9 · Modules 1–2</span><span class="tk"><b>Part I</b>: 30 multiple-choice items (30 points) · <b>Part II</b>: two take-home essays (35 points each)</span><span class="fn">If asked to upload your essays: <code>Lastname_MidtermExam.pdf</code></span></span><span class="lk"><span class="open off">Exam link posted in Teams on Day 13</span><span class="act"><a class="open task" href="tasks.html#exam">Essay rubric</a><a class="open sbm" href="https://drive.google.com/drive/folders/1ZqMfWR2CyK4gE_5_AmdpBOZX8_B1RisI" target="_blank" rel="noopener">Submit essays</a></span></span></div><div class="wkrow">Final period · Weeks 10–18 · Sessions 3–4 and the colloquium</div><div class="mod wl" id="m-03"><span class="no">03</span><span class="t">Englishes in Contact: Multilingual Practice, Change, and Standards<span class="s">Live Session 3 (<span class="dt" data-day="15">Day 15</span>) · syllabus Weeks 10–13 · Bilingualism, diglossia and code-switching · translanguaging and communities of practice · pidgins, creoles, language shift and revitalization · standards, codification, national and official languages</span><span class="tk"><b>Checkpoint</b>: Research Proposal Checkpoint (ungraded) · <b>Task 4</b>: Discourse Data Analysis: Code-Switching and Translanguaging (100 points)</span><span class="fn">Name your file: <code>Lastname_Proposal.pdf</code> · <code>Lastname_Task4.pdf</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/19tcRPH3D1IirK7bkkinp6TtOlYIRSZYO6ooCcMT7eqU/view" target="_blank" rel="noopener">Session 3 slides</a><a class="open" href="https://drive.google.com/file/d/1XFiPdAGlx6WuWNjd4gWryF39ZWEvZLeS/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="open off">Quiz 3 closes Day 20 · link in Teams</span><a class="open alt" href="#r-m3">Further reading</a><span class="act"><span class="due">Checkpoint due <span class="dt" data-day="17">Day 17</span></span><a class="open task" href="tasks.html#rp0">Checkpoint</a><span class="due">Task 4 due <span class="dt" data-day="20">Day 20</span></span><a class="open task" href="tasks.html#t4">Task 4</a><a class="open sbm" href="https://drive.google.com/drive/folders/18I9nwRl5xS3WYg_BpIFGrGy7NiLQCgWV" target="_blank" rel="noopener">Submit proposal</a><a class="open sbm" href="https://drive.google.com/drive/folders/1jh8bPTN98U_ZGvEsn6Fg6mZ_UREzqAjZ" target="_blank" rel="noopener">Submit Task 4</a></span></span></div><div class="mod wl" id="m-04"><span class="no">04</span><span class="t">Whose English? Attitudes, Policy, Pedagogy, and AI<span class="s">Live Session 4 (<span class="dt" data-day="22">Day 22</span>) · syllabus Weeks 14–18 · Language attitudes and linguistic (in)security · ownership, native-speakerism and RA 12027 · Global Englishes language teaching and assessment · digital Englishes, generative AI and linguistic bias · the research colloquium</span><span class="tk"><b>Task 5</b>: Policy Brief: Ownership of English and Language Policy (100 points) · <b>Task 6</b>: Pedagogical Proposal: Global Englishes Teaching and AI (100 points) · <b>Research paper</b>: Final Research Paper and Colloquium (150 + 50 points)</span><span class="fn">Name your file: <code>Lastname_Task5.pdf</code> · <code>Lastname_Task6.pdf</code> · <code>Lastname_ResearchPaper.pdf</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1lIR3QJ5hg2ey_5tAQaWq8vkcY3Cx_nscrTvYpX7xvgk/view" target="_blank" rel="noopener">Session 4 slides</a><a class="open" href="https://drive.google.com/file/d/1OZtLTt50_6TPxwmdKnoaYchSSagKR-85/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="open off">Quiz 4 closes Day 26 · link in Teams</span><a class="open alt" href="#r-m4">Further reading</a><span class="act"><span class="due">Task 5 due <span class="dt" data-day="24">Day 24</span></span><a class="open task" href="tasks.html#t5">Task 5</a><span class="due">Task 6 due <span class="dt" data-day="26">Day 26</span></span><a class="open task" href="tasks.html#t6">Task 6</a><span class="due">Research paper due <span class="dt" data-day="28">Day 28</span></span><a class="open task" href="tasks.html#rp">Research paper</a><a class="open sbm" href="https://drive.google.com/drive/folders/1ekeZoRzCw_Q8xpJ2OOj5LUtEa9mOGdNZ" target="_blank" rel="noopener">Submit Task 5</a><a class="open sbm" href="https://drive.google.com/drive/folders/1vLORwNlNB43bIqVd57sSE8TcD3JEpjri" target="_blank" rel="noopener">Submit Task 6</a><a class="open sbm" href="https://drive.google.com/drive/folders/18I9nwRl5xS3WYg_BpIFGrGy7NiLQCgWV" target="_blank" rel="noopener">Submit paper</a></span></span></div><div class="mod wl" id="m-fx"><span class="no">FX</span><span class="t">Final Examination<span class="s">Released <span class="dt" data-day="29">Day 29</span>, due <span class="dt" data-day="31">Day 31</span> · 72-hour take-home · syllabus Week 18 · Modules 3–4</span><span class="tk"><b>Part I</b>: 30 multiple-choice items (30 points) · <b>Part II</b>: two take-home essays (35 points each)</span><span class="fn">If asked to upload your essays: <code>Lastname_FinalExam.pdf</code></span></span><span class="lk"><span class="open off">Exam link posted in Teams on Day 29</span><span class="act"><a class="open task" href="tasks.html#exam">Essay rubric</a><a class="open sbm" href="https://drive.google.com/drive/folders/1EE36AwYjD4N7MCr9efjOL5iOXOp9EZ0K" target="_blank" rel="noopener">Submit essays</a></span></span></div>
+  </div>
+  <p class="note"><b>Quiz links.</b> Each session quiz has 10 multiple-choice items (10 points) and checks your module reading. The link is posted in your Teams class group after each live session. <b>Can’t open a file?</b> If Google Drive says “Request access”, sign in with the Google account you gave your professor and try again, or send a message on MS Teams.</p>
+</div></section>
+
+<!-- ============ GRADING ============ -->
+<section id="grading"><div class="wrap">
+  <div class="head">
+    <h2>How your grade is built</h2>
+    <p>You receive two period grades, Midterm and Final, and each is built the same way. Your course grade is the average of the two.</p>
+  </div>
+  <div class="bars">
+    <div class="bar big"><span class="nm">Class standing<small>The two parts below make up this 70%</small></span><span class="track"><i style="width:70%"></i></span><span class="v">70%</span></div>
+    <div class="bar"><span class="nm">Research project and performance tasks<small>Tasks 1–6, the research paper and the colloquium</small></span><span class="track"><i style="width:50%"></i></span><span class="v">50%</span></div>
+    <div class="bar"><span class="nm">Reading responses, seminar leadership and participation<small>Session quizzes, participation in the live sessions, colloquium peer reviews</small></span><span class="track"><i style="width:20%"></i></span><span class="v">20%</span></div>
+    <div class="bar big"><span class="nm">Major examination<small>Midterm or Final Examination: take-home critical essays</small></span><span class="track"><i style="width:30%"></i></span><span class="v">30%</span></div>
+  </div>
+  <div class="gradegrid" style="margin-top:16px">
+    <div class="sheet">
+      <h3>Period grade</h3>
+      <p class="formula">Class standing (70%) + Major exam (30%)</p>
+      <p style="margin:0;font-size:16.5px"><b>Midterm:</b> Task 1 (50), Task 2 (100), Task 3 (100); Quizzes 1–2; participation in Sessions 1–2; Midterm Examination (100).<br><b>Final:</b> Tasks 4–6 (100 each), research paper (150) and colloquium (50); Quizzes 3–4; participation in Sessions 3–4 and colloquium peer reviews; Final Examination (100).</p>
+    </div>
+    <div class="sheet">
+      <h3>Course grade</h3>
+      <p class="formula">(Midterm + Final) ÷ 2</p>
+      <p style="margin:0;font-size:16.5px">The lowest passing grade for the PhD is <b>1.75 (90–92%)</b>.</p>
+      <table class="scale"><thead><tr><th>Percentage</th><th>Grade</th><th>Description</th></tr></thead><tbody>
+        <tr><td>99–100</td><td>1.00</td><td>Outstanding</td></tr>
+        <tr><td>96–98</td><td>1.25</td><td>Very Satisfactory</td></tr>
+        <tr><td>93–95</td><td>1.50</td><td>Satisfactory</td></tr>
+        <tr class="pass"><td>90–92</td><td>1.75</td><td>Passing for PhD</td></tr>
+        <tr><td>Below 90</td><td>5.00</td><td>Failure (PhD)</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+  <p class="note"><b>All major outputs are scored with analytic rubrics</b>, shared on the <a href="tasks.html">Tasks</a> page from the start. Late work loses 10 percent per day unless an extension is approved before the deadline. Check your progress any time on <a href="scores.html">My Scores</a>; your professor sends you a private access code on MS Teams.</p>
+</div></section>
+
+<!-- ============ POLICIES ============ -->
+<section id="policies"><div class="wrap">
+  <div class="head">
+    <h2>Course policies</h2>
+    <p>The class policies from the approved syllabus and the task guidelines, in brief.</p>
+  </div>
+  <div class="pols">
+    <div class="pol"><h3>Live sessions</h3><p>There are only four live sessions and a colloquium, so attend each one on time with your camera on when asked. Skim the module before each session; the session assumes you have. If you cannot attend for a valid reason, message your professor on MS Teams beforehand.</p></div>
+    <div class="pol"><h3>Deadlines and late work</h3><p>Deadlines are on the <a href="#calendar">calendar</a> and the <a href="tasks.html">Tasks</a> page. Late work loses 10 percent per day unless an extension is approved before the deadline. The examinations have a 72-hour take-home window.</p></div>
+    <div class="pol"><h3>Generative AI</h3><p>You may use AI tools for brainstorming and language checking only when you disclose it in an AI-use statement at the end of the output. The analysis, the argument and the interpretation of data must be your own. Undisclosed use is treated under the University’s academic integrity policy.</p></div>
+    <div class="pol"><h3>Honest work</h3><p>Every task is individual work. Plagiarism, fabricated data and undisclosed AI use are handled under the UPHSD academic integrity policy and the Graduate School’s rules.</p></div>
+    <div class="pol"><h3>Research ethics and data privacy</h3><p>Research involving human participants follows the Graduate School’s ethics review procedures and the Data Privacy Act of 2012 (RA 10173). Get consent where required, anonymize your data, and upload consent forms with Task 4.</p></div>
+    <div class="pol"><h3>Library books</h3><p>Copyrighted books are borrowed or accessed through the UPHSD library. Do not upload pirated copies to any course folder.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ READINGS ============ -->
+<section id="readings"><div class="wrap">
+  <div class="head">
+    <h2>Readings</h2>
+    <p>Each module names its key readings for every section. The books below are the core texts from the approved syllabus; the full list, sorted by module, is in the reading list.</p>
+  </div>
+  <div class="read">
+    <details open>
+      <summary><span>Core texts <small>· 6 titles, from the approved syllabus</small></span></summary>
+      <ol>
+        <li>Galloway, N., &amp; Rose, H. (2015). <i>Introducing Global Englishes</i>. Routledge.</li>
+        <li>Jenkins, J. (2015). <i>Global Englishes: A resource book for students</i> (3rd ed.). Routledge.</li>
+        <li>Kirkpatrick, A. (Ed.). (2020). <i>The Routledge handbook of world Englishes</i> (2nd ed.). Routledge.</li>
+        <li>Melchers, G., Shaw, P., &amp; Sundkvist, P. (2019). <i>World Englishes</i> (3rd ed.). Routledge.</li>
+        <li>Schneider, E. W. (2020). <i>English around the world: An introduction</i> (2nd ed.). Cambridge University Press.</li>
+        <li>Schreier, D., Hundt, M., &amp; Schneider, E. W. (Eds.). (2020). <i>The Cambridge handbook of world Englishes</i>. Cambridge University Press.</li>
+      </ol>
+    </details>
+    <details>
+      <summary><span>Philippine and Asian Englishes <small>· 6 titles</small></span></summary>
+      <ol>
+        <li>Biermeier, T. (2024). Endonormative stabilization in Philippine English lexis. <i>World Englishes</i>. https://doi.org/10.1111/weng.12671</li>
+        <li>Bolton, K., Botha, W., &amp; Kirkpatrick, A. (Eds.). (2020). <i>The handbook of Asian Englishes</i>. Wiley-Blackwell.</li>
+        <li>Borlongan, A. M. (Ed.). (2023). <i>Philippine English: Development, structure, and sociology of English in the Philippines</i>. Routledge.</li>
+        <li>Cruz, P. A. T., &amp; Martin, I. P. (2024). Researching Philippine Englishes. <i>World Englishes, 43</i>(4), 534–540. https://doi.org/10.1111/weng.12668</li>
+        <li>Martin, I. P. (2014). Philippine English revisited. <i>World Englishes, 33</i>(1), 50–59.</li>
+        <li>Tupas, R. (Ed.). (2015). <i>Unequal Englishes: The politics of Englishes today</i>. Palgrave Macmillan.</li>
+      </ol>
+    </details>
+    <details>
+      <summary><span>Theory, models and contact <small>· 8 titles</small></span></summary>
+      <ol>
+        <li>Buschfeld, S., &amp; Kautzsch, A. (2017). Towards an integrated approach to postcolonial and non-postcolonial Englishes. <i>World Englishes, 36</i>(1), 104–126.</li>
+        <li>Canagarajah, S. (2013). <i>Translingual practice: Global Englishes and cosmopolitan relations</i>. Routledge.</li>
+        <li>García, O., &amp; Li Wei. (2014). <i>Translanguaging: Language, bilingualism and education</i>. Palgrave Macmillan.</li>
+        <li>Kachru, B. B. (Ed.). (1992). <i>The other tongue: English across cultures</i> (2nd ed.). University of Illinois Press.</li>
+        <li>Li Wei. (2018). Translanguaging as a practical theory of language. <i>Applied Linguistics, 39</i>(1), 9–30.</li>
+        <li>Mesthrie, R., &amp; Bhatt, R. M. (2008). <i>World Englishes: The study of new linguistic varieties</i>. Cambridge University Press.</li>
+        <li>Schneider, E. W. (2007). <i>Postcolonial English: Varieties around the world</i>. Cambridge University Press.</li>
+        <li>Seidlhofer, B. (2011). <i>Understanding English as a lingua franca</i>. Oxford University Press.</li>
+      </ol>
+    </details>
+    <details>
+      <summary><span>Pedagogy, policy and technology <small>· 8 titles</small></span></summary>
+      <ol>
+        <li>Fleisig, E., Smith, G., Bossi, M., Rustagi, I., Yin, X., &amp; Klein, D. (2024). Linguistic bias in ChatGPT: Language models reinforce dialect discrimination. arXiv. https://arxiv.org/abs/2406.08818</li>
+        <li>Galloway, N., &amp; Rose, H. (2018). Incorporating Global Englishes into the ELT classroom. <i>ELT Journal, 72</i>(1), 3–14.</li>
+        <li>Holliday, A. (2006). Native-speakerism. <i>ELT Journal, 60</i>(4), 385–387.</li>
+        <li>Kirkpatrick, A. (2007). <i>World Englishes: Implications for international communication and English language teaching</i>. Cambridge University Press.</li>
+        <li>Lee, S., Jeon, J., McKinley, J., &amp; Rose, H. (2025). Generative AI and English language teaching: A global Englishes perspective. <i>Annual Review of Applied Linguistics</i>. https://doi.org/10.1017/S0267190525100184</li>
+        <li>Republic Act No. 12027. (2024). An Act discontinuing the use of the mother tongue as medium of instruction from Kindergarten to Grade 3.</li>
+        <li>Rose, H., McKinley, J., &amp; Galloway, N. (2021). Global Englishes and language teaching: A review of pedagogical research. <i>Language Teaching, 54</i>(2), 157–189.</li>
+        <li>Lange, C., &amp; Leuckert, S. (2020). <i>Corpus linguistics for World Englishes: A guide for research</i>. Routledge.</li>
+      </ol>
+    </details>
+  </div>
+  <p class="note">The <a href="https://docs.google.com/document/d/1tL8AvLHD1dN0hyreGXc1Z9cF_ZE3oowfoG97tJWT7ck/view" target="_blank" rel="noopener">Further References and Reading List</a> has every module reading in APA 7th edition, the open-access articles, and two library copies shared by the UPHSD Molino Library: <a href="https://drive.google.com/file/d/13vPWT9pG02KjfIDVYElMs3x1ENk7f9B9/view" target="_blank" rel="noopener">Borlongan, <i>Philippine English</i></a> and <a href="https://drive.google.com/file/d/12g1J9xPZp_Lt8tW6epwjO-oL7Kuw42-E/view" target="_blank" rel="noopener">Sadeghpour &amp; Sharifian, <i>Cultural Linguistics and World Englishes</i></a>.</p>
+</div></section>
+
+<!-- ============ FURTHER READING ============ -->
+<section id="further"><div class="wrap">
+  <div class="head">
+    <h2>Further reading</h2>
+    <p>16 free online sources matched to the modules: archives, atlases, corpora, primary policy texts and open research. They go beyond the core readings and will help you build stronger tasks and a sharper research paper.</p>
+  </div>
+  <div class="rintro">
+    <div>
+      <p>Every link goes to a source you can trust: a university, a research archive, a scholarly atlas, an international organization or the text of the law itself. Each one was checked and working when this list was put together in December 2026, and all are free to open.</p>
+      <p>Use them the way a researcher would. Start from a question the module raised, go to the primary source or the data, and come back with evidence. Each module has a <b>Further reading</b> link that jumps straight to its sources.</p>
+    </div>
+    <div class="check">
+      <h3>Before you cite any source</h3>
+      <ul>
+        <li><b>Is it peer reviewed?</b> Preprints on arXiv are not yet reviewed. Cite them as preprints and check for a published version.</li>
+        <li><b>Is it current?</b> For the literature review, most sources should be from 2015 onward.</li>
+        <li><b>Is it the primary text?</b> Cite the law, the corpus or the original study, not a summary of it.</li>
+        <li><b>Is the data described?</b> Corpus and survey claims need the corpus, the sample and the method.</li>
+        <li><b>AI summaries:</b> go back to the original before you quote or cite anything.</li>
+      </ul>
+    </div>
+  </div>
+  <details class="rterm" open><summary>Midterm period <span>Modules 1–2</span></summary><div class="rgrid"><div class="rblock" id="r-m1"><h4><span>Module 1</span>Englishes in the World: Spread, History, and the Three Circles</h4><ul class="rl"><li><a href="https://philippines.michiganintheworld.history.lsa.umich.edu/s/exhibit/page/a-brief-history-of-the-thomasites" target="_blank" rel="noopener">A Brief History of the Thomasites</a><span class="pub">University of Michigan, “Michigan in the World”</span><span class="why">A short, illustrated exhibit on the American teachers who arrived on the USAT <i>Thomas</i> in 1901 and the school system they built. Read it with section 1.3 of the module.</span></li><li><a href="https://tdl-ir.tdl.org/items/9c79a529-f460-45c8-a541-09a65dabce91" target="_blank" rel="noopener">“A Great Army of Instruction”: American Teachers and the Negotiation of Empire in the Philippines</a><span class="pub">Steinbock-Pratt, doctoral dissertation, University of Texas at Austin</span><span class="why">A full historical study of the American teachers in the Philippines, free in the university repository. Useful for the colonial-education argument in Task 1 and the Midterm essays.</span></li><li><a href="https://www.dialectsarchive.com/philippines" target="_blank" rel="noopener">Philippines recordings</a><span class="pub">IDEA: International Dialects of English Archive</span><span class="why">Fifteen recorded Filipino speakers of English, with age, place and language background. Listen before you write the language biography in Task 1: whose English sounds “correct” to you, and why?</span></li></ul></div><div class="rblock" id="r-m2"><h4><span>Module 2</span>Modelling and Describing Englishes: From the Dynamic Model to Corpus Evidence</h4><ul class="rl"><li><a href="https://ewave-atlas.org/" target="_blank" rel="noopener">eWAVE: The Electronic World Atlas of Varieties of English</a><span class="pub">Kortmann, Lunkenheimer & Ehret (eds.), open access</span><span class="why">A searchable atlas of 235 morphosyntactic features across 77 varieties of English, Philippine English included. Use it to find a feature worth testing in the Task 3 corpus mini-study.</span></li><li><a href="https://www.ice-corpora.uzh.ch/en.html" target="_blank" rel="noopener">International Corpus of English (ICE)</a><span class="pub">University of Zurich</span><span class="why">Home of the ICE corpora, including ICE-Philippines, with access conditions and web queries. Request research access early: you need it for Task 3.</span></li><li><a href="https://voice.acdh.oeaw.ac.at/" target="_blank" rel="noopener">VOICE: Vienna-Oxford International Corpus of English</a><span class="pub">University of Vienna</span><span class="why">An open-access corpus of more than one million words of spoken English as a lingua franca. Read a few transcripts when you weigh the ELF paradigm against the WE models in Task 2.</span></li><li><a href="https://accent.gmu.edu/" target="_blank" rel="noopener">The Speech Accent Archive</a><span class="pub">George Mason University</span><span class="why">The same short paragraph read by speakers of many first languages. Compare Filipino speakers with others when you study the phonological features in section 2.3.</span></li></ul></div></div></details>
+  <details class="rterm" open><summary>Final period <span>Modules 3–4</span></summary><div class="rgrid"><div class="rblock" id="r-m3"><h4><span>Module 3</span>Englishes in Contact: Multilingual Practice, Change, and Standards</h4><ul class="rl"><li><a href="https://apics-online.info/contributions/46" target="_blank" rel="noopener">Zamboanga Chabacano</a><span class="pub">APiCS Online: Atlas of Pidgin and Creole Language Structures</span><span class="why">A structural survey of the Spanish-based creole of Zamboanga by Patrick O. Steinkrüger. Use it as the Philippine contact case in section 3.3.</span></li><li><a href="https://ich.unesco.org/doc/src/00120-EN.pdf" target="_blank" rel="noopener">Language Vitality and Endangerment</a><span class="pub">UNESCO Ad Hoc Expert Group on Endangered Languages (2003)</span><span class="why">The nine factors UNESCO uses to judge whether a language is safe or endangered. Apply them to a Philippine language you know.</span></li><li><a href="https://www.endangeredlanguages.com/" target="_blank" rel="noopener">The Endangered Languages Project</a><span class="pub">Endangered Languages Project</span><span class="why">A world map of endangered languages with a resource library and community revitalization stories, including Philippine languages.</span></li><li><a href="https://lawphil.net/consti/cons1987.html" target="_blank" rel="noopener">The 1987 Constitution of the Republic of the Philippines</a><span class="pub">LawPhil Project</span><span class="why">The full text. Read Article XIV, Sections 6 and 7, on Filipino as the national language and Filipino and English as the official languages, for section 3.4.</span></li></ul></div><div class="rblock" id="r-m4"><h4><span>Module 4</span>Whose English? Attitudes, Policy, Pedagogy, and AI</h4><ul class="rl"><li><a href="https://lawphil.net/statutes/repacts/ra2024/ra_12027_2024.html" target="_blank" rel="noopener">Republic Act No. 12027 (2024)</a><span class="pub">LawPhil Project</span><span class="why">The law that discontinued the mother tongue as the medium of instruction from Kindergarten to Grade 3. Read the primary text before you write the Task 5 policy brief.</span></li><li><a href="https://www.deped.gov.ph/2025/05/28/implementing-rules-and-regulations-of-republic-act-no-12027-titled-an-act-discontinuing-the-use-of-the-mother-tongue-as-medium-of-instruction-from-kindergarten-to-grade-3-providing-for-its-optional/" target="_blank" rel="noopener">Implementing Rules and Regulations of RA 12027</a><span class="pub">Department of Education</span><span class="why">How DepEd puts the law into practice, including the optional use of the mother tongue. Policy briefs should cite the IRR as well as the Act.</span></li><li><a href="https://arxiv.org/abs/2406.08818" target="_blank" rel="noopener">Linguistic Bias in ChatGPT: Language Models Reinforce Dialect Discrimination</a><span class="pub">Fleisig, Smith, Bossi, Rustagi, Yin & Klein (2024), arXiv</span><span class="why">An open study of how a chatbot responds to ten varieties of English. Use its design as a model for the matched-text AI audit in Task 6.</span></li><li><a href="https://arxiv.org/abs/2406.08726" target="_blank" rel="noopener">Standard Language Ideology in AI-Generated Language</a><span class="pub">Smith, Fleisig, Rustagi & Yin (2024), arXiv</span><span class="why">A position paper on how large language models reproduce standard language ideology. Pair it with section 4.4 of the module.</span></li><li><a href="https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html" target="_blank" rel="noopener">APA Formatting and Style Guide (7th edition)</a><span class="pub">Purdue Online Writing Lab</span><span class="why">A quick check for the APA 7th formatting that every task, the research paper and the examination essays require.</span></li></ul></div></div></details>
+</div></section>
+
+<!-- ============ RESEARCH TOOLS ============ -->
+<section id="tools"><div class="wrap">
+  <div class="head">
+    <h2>Research tools</h2>
+    <p>The corpora you need for Task 3 and the research paper, and the journals to read and to target. Request corpus access early: some accounts take days to approve.</p>
+  </div>
+  <div class="texts">
+    <a href="https://www.ice-corpora.uzh.ch/en.html" target="_blank" rel="noopener"><b>ICE-Philippines and ICE-GB</b><span>International Corpus of English · request research access · Task 3</span></a>
+    <a href="https://www.english-corpora.org/glowbe/" target="_blank" rel="noopener"><b>GloWbE</b><span>Corpus of Global Web-based English, 1.9 billion words · free registration, daily query limits · Task 3</span></a>
+    <a href="https://voice.acdh.oeaw.ac.at/" target="_blank" rel="noopener"><b>VOICE</b><span>Spoken English as a lingua franca · open access · Task 2</span></a>
+    <a href="https://ewave-atlas.org/" target="_blank" rel="noopener"><b>eWAVE</b><span>World atlas of morphosyntactic variation in English · open access · Task 3</span></a>
+    <a href="https://www.dialectsarchive.com/philippines" target="_blank" rel="noopener"><b>IDEA: Philippines</b><span>Recorded Filipino speakers of English · Tasks 1 and 3</span></a>
+    <a href="https://apics-online.info/contributions/46" target="_blank" rel="noopener"><b>APiCS: Zamboanga Chabacano</b><span>Atlas of Pidgin and Creole Language Structures · Module 3</span></a>
+  </div>
+  <h3 class="sub">Journals to search and to target</h3>
+  <ul class="chips">
+    <li><i>World Englishes</i> (Wiley)</li><li><i>English Today</i> (Cambridge)</li><li><i>Asian Englishes</i> (Routledge)</li><li><i>English World-Wide</i> (John Benjamins)</li><li><i>Journal of English as a Lingua Franca</i> (De Gruyter)</li><li><i>Philippine Journal of Linguistics</i> (LSP)</li>
+  </ul>
+  <p class="note">Your final research paper is written in the format of a journal you could realistically target. Choose it early and read two or three of its recent articles to see how they are built.</p>
+</div></section>
+
+<!-- ============ CONSULTATION ============ -->
+<section id="consultation"><div class="wrap">
+  <div class="head">
+    <h2>Consultation</h2>
+    <p>Questions about a reading, your research design or your grade are always welcome. Here is how to reach your professor.</p>
+  </div>
+  <div class="consult">
+    <div class="pol">
+      <h3>MS Teams</h3>
+      <p><b>Monday to Friday, 8:00 AM – 8:00 PM</b></p>
+      <p style="margin:0">Send a message any time within these hours. Expect a reply within 24 hours, and feedback on your research proposal within 48 hours.</p>
+    </div>
+    <div class="pol">
+      <h3>On campus</h3>
+      <p><b>By appointment</b></p>
+      <p style="margin:0">Message your professor on MS Teams to set a time.</p>
+    </div>
+    <div class="pol">
+      <h3>Email</h3>
+      <div class="mail"><span id="em">carlo.villalon@perpetualdalta.edu.ph</span><button type="button" id="copy">Copy</button></div>
+      <p style="margin:0">Put <b>PHDENG 3316</b> in the subject line.</p>
+    </div>
+  </div>
+</div></section>
+
+<div class="quote"><div class="wrap">
+  <blockquote>English belongs to everyone who uses it. <mark>The question is who gets to say so.</mark></blockquote>
+  <cite>PHDENG 3316 · World Englishes</cite>
+</div></div>
+
+</main>
+
+<footer><div class="wrap">
+  <p>Class site maintained by Carlo S. Villalona, LPT, PhD, for PHDENG 3316 World Englishes, Graduate School of Education, University of Perpetual Help System DALTA, Las Piñas Campus. It is not an official University website. Materials are for use in this class only.</p>
+  <p style="margin-top:10px">For dates and deadlines, this website takes precedence over the modules and other course files.</p>
+</div></footer>
+<script>
+(function(){
+  var b=document.getElementById('copy'),e=document.getElementById('em');
+  b.addEventListener('click',function(){
+    var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)};
+    if(navigator.clipboard){navigator.clipboard.writeText(e.textContent).then(done,function(){})}
+    else{var r=document.createRange();r.selectNode(e);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');done()}catch(x){}}
+  });
+  var links=[].slice.call(document.querySelectorAll('.nav li a')),map={};
+  links.forEach(function(a){var h=a.getAttribute('href');if(h.charAt(0)==='#')map[h.slice(1)]=a});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[x.target.id];if(a){a.classList.add('on')}}})},{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  }
+})();
+</script>
+
+<script>
+// Open the right reading group when a module's "Further reading" link is used.
+(function(){
+  function openFor(hash){
+    if(!hash||hash.indexOf('#r-m')!==0)return;
+    var el=document.querySelector(hash); if(!el)return;
+    var d=el.closest('details'); if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}
+  }
+  document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#r-m"]');if(a)openFor(a.getAttribute('href'))});
+  openFor(location.hash);
+})();
+</script>
+
+<script>
+// ---- Course calendar ----------------------------------------------------
+// The calendar counts days from Live Session 1 (Day 1). When the date of Session 1 is set,
+// type it below as 'YYYY-MM-DD' (e.g. '2027-01-09') and every "Day N" on the site shows its real date.
+var COURSE_START = '';
+(function(){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(COURSE_START))return;
+  var p=COURSE_START.split('-'),base=Date.UTC(+p[0],+p[1]-1,+p[2]);
+  var W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function fmt(n){var d=new Date(base+(n-1)*864e5);return W[d.getUTCDay()]+', '+d.getUTCDate()+' '+M[d.getUTCMonth()]+' '+d.getUTCFullYear()}
+  [].forEach.call(document.querySelectorAll('[data-day]'),function(el){
+    var n=+el.getAttribute('data-day'),s=fmt(n);
+    if(el.classList.contains('dt'))el.textContent=s;else el.textContent=s;
+  });
+  var c=document.getElementById('calstate');if(c)c.textContent='Dates below are counted from Live Session 1 on '+fmt(1)+'.';
+})();
+</script>
+<script src="assets/season.js" defer></script>
+</body>
+</html>
