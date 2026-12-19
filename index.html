@@ -560,6 +560,17 @@ footer p{margin:0;max-width:52em}
 .tft .open.subm:hover{background:var(--plum-2)}
 .tjump{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
 .hero.banner h1.ttl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* learner profile */
+.lp{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+.lp ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
+.lp ol.steps li{counter-increment:s;position:relative;padding:18px 20px 18px 64px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.lp ol.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--plum);color:#fff;font-family:var(--display);font-weight:700;display:grid;place-items:center}
+.lp ol.steps h3{margin:0 0 6px}
+.lp ol.steps p{margin:0 0 12px;color:var(--muted);font-size:16px}
+.lp ol.steps p:last-child{margin-bottom:0}
+.lp .btns{margin-top:4px}
+.lp code{font-size:15px;background:var(--gold-soft);padding:1px 6px;border-radius:6px;word-break:break-all}
+@media (max-width:860px){.lp{grid-template-columns:1fr}}
 </style>
 <style>
 /* ---------- PHDENG 3316 additions ---------- */
@@ -594,6 +605,7 @@ footer p{margin:0;max-width:52em}
       <li><a href="#about">About</a></li>
       <li><a href="#professor">Professor</a></li>
       <li><a href="#start">Start here</a></li>
+      <li><a href="#profile">Learner Profile</a></li>
       <li><a href="#calendar">Calendar</a></li>
       <li><a href="#modules">Modules</a></li>
       <li><a href="tasks.html">Tasks</a></li>
@@ -760,12 +772,11 @@ footer p{margin:0;max-width:52em}
       <p>One page: what the course is about, what you will be able to do by the end, the 18-week roadmap, how you are graded, and the core readings.</p>
       <span class="go">Open the overview</span>
     </a>
-    <div class="doc">
-      <h3>Learner Profile</h3>
-      <p>Due before Session 1: Sunday, 20 December 2026, 7:00 AM. Type your answers in the shaded fields, save the form as Lastname_LearnerProfile.pdf, then upload it. Sign in with a Google account to upload.</p>
-      <span class="go2"><a href="assets/PHDENG3316-Learner-Profile.pdf" download>Download the form (PDF)</a></span>
-      <span class="go2"><a href="https://drive.google.com/drive/folders/1_OH7UStdiED1SOAltcdgZ4NjK76JmPYt" target="_blank" rel="noopener">Upload your accomplished form</a></span>
-    </div>
+    <a class="doc" href="#profile">
+      <h3>Learner Profile and Research Readiness</h3>
+      <p>Your first task: a one-page fillable form about your language background, research experience and plans for the course research. Due Sunday, 20 December 2026, before Online Session 1 (class starts at 7:00 AM).</p>
+      <span class="go">Get the profile</span>
+    </a>
     <a class="doc" href="https://drive.google.com/file/d/1cuvoIvqIxIfCbRsmM9YWSm4uF28GWe3K/view" target="_blank" rel="noopener">
       <h3>Full course syllabus</h3>
       <p>The approved syllabus with the learning outcomes, topics, activities and assessments for every unit, and the full reference list.</p>
@@ -806,6 +817,41 @@ footer p{margin:0;max-width:52em}
       <p>Message your professor on MS Teams, or set a time for a video call.</p>
       <span class="go">See consultation hours</span>
     </a>
+  </div>
+</div></section>
+
+<!-- ============ LEARNER PROFILE ============ -->
+<section id="profile"><div class="wrap">
+  <div class="head">
+    <h2>Learner Profile and Research Readiness</h2>
+    <p>This one-page form helps your professor get to know your language repertoire, research background and plans, so consultations, peer review pairings and feedback can be built around your work. It informs Task 2, Task 3, Task 4 and the Performance Task.</p>
+  </div>
+  <div class="lp">
+    <ol class="steps">
+      <li>
+        <h3>Download the form</h3>
+        <p>Open the PDF and download a copy to your computer.</p>
+        <div class="btns"><a class="btn dark" href="https://drive.google.com/file/d/1AMR3hlFC8nhOrWpNmSU_7fM4uOICnOFu/view?usp=drivesdk" target="_blank" rel="noopener">Download the profile (PDF)</a></div>
+      </li>
+      <li>
+        <h3>Fill it in and save</h3>
+        <p>Open it in Adobe Acrobat Reader or another PDF reader that supports fillable forms. Type in the shaded fields, then save it as:</p>
+        <p><code>Lastname_LearnerProfile.pdf</code></p>
+      </li>
+      <li>
+        <h3>Upload your file</h3>
+        <p>Sign in with a Google account and upload your saved form to the submission folder. Upload only your own file, and please do not open, rename or move anyone else’s.</p>
+        <div class="btns"><a class="btn line" href="https://drive.google.com/drive/folders/1_OH7UStdiED1SOAltcdgZ4NjK76JmPYt" target="_blank" rel="noopener">Open the upload folder</a></div>
+      </li>
+    </ol>
+    <div class="pol">
+      <h3>When it is due</h3>
+      <p>Submit it on <span class="due">Sun, 20 Dec 2026, before Online Session 1</span> (class starts at 7:00 AM PHT), so your professor can read it before we meet.</p>
+      <h3 style="margin-top:20px">Why it matters</h3>
+      <p>Your answers on your language repertoire, research methods, data access and ethics help your professor plan consultations, pair you for peer review, and check early that each research task is feasible for you.</p>
+      <h3 style="margin-top:20px">Your privacy</h3>
+      <p style="margin:0">Under the Data Privacy Act of 2012 (RA 10173), your answers are used only for course planning in PHDENG 3316 and are not shared outside the course.</p>
+    </div>
   </div>
 </div></section>
 
